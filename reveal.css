@@ -1,0 +1,42 @@
+@media (prefers-reduced-motion: no-preference) {
+  .scroll-reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 650ms ease, transform 650ms ease;
+  }
+
+  .scroll-reveal.is-visible,
+  .scroll-reveal:focus-within {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .timing-reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 600ms ease, transform 600ms ease;
+  }
+  .timing-reveal.timing-visible {
+    opacity: 1;
+    transform: translateY(0);
+
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .timing-line .trail path[pathLength] {
+    animation: none;
+    stroke-dasharray: 700;
+    stroke-dashoffset: calc(700 * (1 - var(--line-progress, 0)));
+    transition: stroke-dashoffset 600ms ease;
+  }
+  .timing-line .trail-heart {
+    opacity: 0;
+    transition: opacity 600ms ease;
+  }
+  .timing-line.timing-complete .trail-heart {
+    opacity: 1;
+  }
+}
